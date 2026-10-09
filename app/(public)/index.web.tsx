@@ -82,7 +82,7 @@ function PreviewCard() {
         <XStack ai="center" jc="space-between" gap="$3">
           <YStack gap="$2" flex={1}>
             <Text fontSize="$8" fontWeight="900" color="#F8FAFC">
-              Student dashboard
+              Your dashboard
             </Text>
             <Text color="#94A3B8">
               Focused practice, visible progress, and quick wins.
@@ -100,10 +100,10 @@ function PreviewCard() {
           <XStack ai="center" jc="space-between" gap="$3">
             <YStack gap="$1" flex={1}>
               <Text color="#F8FAFC" fontWeight="800">
-                Continue: Intro to Algebra
+                Your progress at a glance:
               </Text>
               <Text color="#94A3B8">
-                Two quick questions left to finish the lesson.
+                Two quick algebra questions left to finish the lesson.
               </Text>
             </YStack>
             <Text color="#FACC15" fontWeight="900">
